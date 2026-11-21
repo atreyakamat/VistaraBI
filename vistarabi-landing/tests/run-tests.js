@@ -198,7 +198,7 @@ if (testsPassed === testsTotal) {
     console.log('📋 NEXT STEPS FOR MANUAL TESTING:');
     console.log('   1. Ensure dev server is running: npm run dev (in parent directory)');
     console.log('   2. Navigate to: http://localhost:3000');
-    console.log('   3. Login: demo@vistarabi.com / demo123');
+    console.log('   3. Login: demo@vistarabi.com / VistaraDemo@2026');
     console.log('   4. Create a project');
     console.log('   5. Upload test CSV files from MANUAL_TESTING_GUIDE.md');
     console.log('   6. Verify quality grades and cleaning summary\n');

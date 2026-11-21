@@ -160,7 +160,7 @@ Tests exit with code 0 on success, 1 on failure.
 
 **Tests fail with "Authentication failed":**
 - Ensure dev server is running on localhost:3000
-- Check demo user exists: demo@vistarabi.com / demo123
+- Check demo user exists: demo@vistarabi.com / VistaraDemo@2026
 
 **Tests timeout:**
 - Increase timeout in test files

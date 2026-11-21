@@ -368,7 +368,13 @@ async function callOllama(
             console.log('[AI] Ollama raw response keys:', Object.keys(data));
             if (data.message) console.log('[AI] Ollama message keys:', Object.keys(data.message));
             
+            // Handle models that separate reasoning into a 'thinking' field (like Qwen/DeepSeek on some Ollama versions)
             content = data.message?.content || '';
+            if (!content && data.message?.thinking) {
+                console.log('[AI] Using thinking field as fallback content');
+                content = data.message.thinking;
+            }
+
             inputTokens = data.prompt_eval_count || 0;
             outputTokens = data.eval_count || 0;
 

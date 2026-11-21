@@ -2,7 +2,7 @@
 
 ## Prerequisites
 - Server running on http://localhost:3000
-- Demo account: demo@vistarabi.com / demo123
+- Demo account: demo@vistarabi.com / VistaraDemo@2026
 - Test datasets prepared
 
 ---
@@ -11,7 +11,7 @@
 
 ### Step 1: Login
 1. Navigate to http://localhost:3000/login
-2. Enter credentials: demo@vistarabi.com / demo123
+2. Enter credentials: demo@vistarabi.com / VistaraDemo@2026
 3. **Verify:** Redirected to dashboard
 
 ### Step 2: Create Project

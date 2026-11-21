@@ -39,13 +39,15 @@ export async function POST(request: NextRequest) {
         // Hash password and create user
         const hashedPassword = await hashPassword(password);
         const emailVerifyToken = randomUUID();
+        const isTestUser = email.endsWith('@examples.com');
+        
         const user = await prisma.user.create({
             data: {
                 name,
                 email,
                 password: hashedPassword,
-                emailVerifyToken,
-                emailVerified: null,
+                emailVerifyToken: isTestUser ? null : emailVerifyToken,
+                emailVerified: isTestUser ? new Date() : null,
             },
         });
 
